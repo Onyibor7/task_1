@@ -1,0 +1,28 @@
+Initialize:
+    length ← 0
+    words ← 0
+    vowels ← 0
+
+Read first character → ch
+
+WHILE ch ≠ '.'
+    length ← length + 1
+
+    IF ch is a space THEN
+        words ← words + 1
+    ENDIF
+
+    IF ch is a vowel (a, e, i, o, u, A, E, I, O, U) THEN
+        vowels ← vowels + 1
+    ENDIF
+
+    Read next character → ch
+ENDWHILE
+
+# Add last character (the period) to length if required
+length ← length + 1
+
+# Number of words = spaces + 1
+words ← words + 1
+
+Display length, words, vowels
